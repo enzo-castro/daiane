@@ -1,0 +1,980 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    color: white;
+
+    overflow-x: hidden;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            #29204d 0%,
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 70%,
+            #32163f 0%,
+            transparent 30%
+        ),
+
+        linear-gradient(
+            180deg,
+            #030014 0%,
+            #080020 40%,
+            #17052c 75%,
+            #250b2e 100%
+        );
+}
+
+
+/* =========================
+   ESTRELAS
+========================= */
+
+.stars,
+.stars-2,
+.stars-3 {
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 0;
+}
+
+.stars::before,
+.stars-2::before,
+.stars-3::before {
+    content: "";
+
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    box-shadow:
+
+        5vw 10vh white,
+        12vw 30vh white,
+        20vw 15vh white,
+        27vw 50vh white,
+        35vw 8vh white,
+        42vw 28vh white,
+        50vw 12vh white,
+        58vw 40vh white,
+        65vw 18vh white,
+        72vw 55vh white,
+        80vw 10vh white,
+        88vw 35vh white,
+        95vw 20vh white,
+
+        8vw 70vh white,
+        18vw 85vh white,
+        30vw 75vh white,
+        45vw 90vh white,
+        60vw 70vh white,
+        75vw 85vh white,
+        90vw 75vh white,
+
+        15vw 5vh white,
+        38vw 65vh white,
+        67vw 90vh white,
+        82vw 45vh white;
+
+    animation:
+        twinkle 4s infinite alternate;
+}
+
+.stars-2 {
+    transform: scale(1.3);
+
+    opacity: 0.5;
+}
+
+.stars-3 {
+    transform: scale(1.7);
+
+    opacity: 0.3;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: 0.2;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================
+   LUA
+========================= */
+
+.moon {
+    position: fixed;
+
+    top: 60px;
+    right: 8%;
+
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    background: #fff9d6;
+
+    box-shadow:
+        0 0 20px #fff9d6,
+        0 0 50px rgba(
+            255,
+            245,
+            180,
+            0.5
+        );
+
+    z-index: 1;
+}
+
+.moon::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 90px;
+    height: 90px;
+
+    border-radius: 50%;
+
+    background: #030014;
+
+    top: -12px;
+    left: 20px;
+}
+
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+main {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding:
+        40px 20px;
+}
+
+.small-title {
+
+    font-size: 1rem;
+
+    color: #ffd6f5;
+
+    margin-bottom: 20px;
+
+    animation:
+        fadeIn 2s ease;
+}
+
+.hero h1 {
+
+    font-size:
+        clamp(
+            2.8rem,
+            8vw,
+            5.5rem
+        );
+
+    background:
+        linear-gradient(
+            90deg,
+            #ffb6e6,
+            #ffffff,
+            #ffd0ed
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    margin-bottom: 25px;
+
+    text-shadow:
+        0 0 30px
+        rgba(
+            255,
+            150,
+            220,
+            0.3
+        );
+}
+
+.intro {
+
+    max-width: 650px;
+
+    color: #e6dff5;
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   BOTÕES
+========================= */
+
+.start-button,
+.love-button {
+
+    border: none;
+
+    padding:
+        15px 28px;
+
+    border-radius: 30px;
+
+    margin-top: 30px;
+
+    font-size: 1rem;
+
+    cursor: pointer;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #e9458f,
+            #8d3bb8
+        );
+
+    box-shadow:
+        0 0 20px
+        rgba(
+            231,
+            69,
+            143,
+            0.4
+        );
+
+    transition:
+        0.3s;
+}
+
+.start-button:hover,
+.love-button:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.04);
+
+    box-shadow:
+        0 0 35px
+        rgba(
+            255,
+            100,
+            190,
+            0.7
+        );
+}
+
+
+/* =========================
+   JARDIM
+========================= */
+
+.jardim {
+
+    padding:
+        100px 20px;
+
+    text-align: center;
+}
+
+.jardim h2,
+.love-generator h2,
+.final h2 {
+
+    font-size: 2.5rem;
+
+    margin-bottom: 15px;
+
+    color: #ffd4ee;
+}
+
+.subtitle {
+
+    color: #cfc2df;
+
+    margin-bottom: 50px;
+}
+
+
+/* =========================
+   FLORES
+========================= */
+
+.flowers {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(
+                230px,
+                1fr
+            )
+        );
+
+    gap: 25px;
+}
+
+.flower-card {
+
+    padding:
+        30px 20px;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.06
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            190,
+            235,
+            0.2
+        );
+
+    backdrop-filter:
+        blur(8px);
+
+    transition:
+        0.4s;
+}
+
+.flower-card:hover {
+
+    transform:
+        translateY(-10px)
+        rotate(1deg);
+
+    background:
+        rgba(
+            255,
+            150,
+            220,
+            0.12
+        );
+
+    border-color:
+        rgba(
+            255,
+            180,
+            230,
+            0.5
+        );
+
+    box-shadow:
+        0 15px 40px
+        rgba(
+            0,
+            0,
+            0,
+            0.3
+        );
+}
+
+.flower {
+
+    font-size: 5rem;
+
+    margin-bottom: 15px;
+
+    animation:
+        flowerFloat
+        4s
+        ease-in-out
+        infinite;
+}
+
+.flower-card h3 {
+
+    color: #ffe3f3;
+
+    margin-bottom: 10px;
+}
+
+.flower-card span {
+
+    color: #afa1c1;
+
+    font-size: 0.85rem;
+}
+
+@keyframes flowerFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0);
+    }
+
+    50% {
+        transform:
+            translateY(-8px);
+    }
+
+}
+
+
+/* =========================
+   GERADOR
+========================= */
+
+.love-generator {
+
+    max-width: 800px;
+
+    margin:
+        80px auto;
+
+    padding:
+        60px 25px;
+
+    text-align: center;
+
+    border-radius: 35px;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.06
+        );
+
+    border:
+        1px solid
+        rgba(
+            255,
+            180,
+            230,
+            0.2
+        );
+
+    backdrop-filter:
+        blur(10px);
+}
+
+.love-generator p {
+
+    color: #cfc4da;
+
+    line-height: 1.7;
+}
+
+.frase {
+
+    min-height: 90px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    margin-top: 30px;
+
+    color: #ffe3f4;
+
+    font-size: 1.3rem;
+
+    font-style: italic;
+
+    line-height: 1.6;
+
+    transition:
+        opacity 0.3s;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final {
+
+    min-height: 70vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding:
+        60px 25px;
+}
+
+.final p {
+
+    max-width: 650px;
+
+    color: #d8cde4;
+
+    line-height: 1.8;
+
+    font-size: 1.1rem;
+}
+
+.final-heart {
+
+    font-size: 5rem;
+
+    animation:
+        heartbeat
+        1.5s
+        infinite;
+}
+
+.signature {
+
+    margin-top: 30px;
+
+    font-size:
+        0.9rem !important;
+
+    color:
+        #a995b7 !important;
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform:
+            scale(1);
+    }
+
+    50% {
+        transform:
+            scale(1.2);
+    }
+
+}
+
+
+/* =========================
+   MODAL
+========================= */
+
+.modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        rgba(
+            0,
+            0,
+            0,
+            0.75
+        );
+
+    backdrop-filter:
+        blur(8px);
+
+    z-index: 100;
+}
+
+.modal.active {
+
+    display: flex;
+}
+
+.letter {
+
+    position: relative;
+
+    width: 100%;
+
+    max-width: 600px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding:
+        45px 35px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff8fc,
+            #ffe8f4
+        );
+
+    color: #4b2140;
+
+    box-shadow:
+        0 0 60px
+        rgba(
+            255,
+            120,
+            210,
+            0.4
+        );
+
+    animation:
+        letterOpen
+        0.4s
+        ease;
+}
+
+@keyframes letterOpen {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(0.7)
+            rotate(-5deg);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1)
+            rotate(0deg);
+    }
+
+}
+
+
+/* =========================
+   BOTÃO FECHAR
+========================= */
+
+.close {
+
+    position: absolute;
+
+    top: 12px;
+    right: 18px;
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 2rem;
+
+    color: #8f5278;
+
+    cursor: pointer;
+
+    transition:
+        0.2s;
+}
+
+.close:hover {
+
+    transform:
+        scale(1.2);
+
+    color:
+        #d02b91;
+}
+
+
+/* =========================
+   IMAGEM DA CARTA
+========================= */
+
+.imagem-carta {
+
+    display: block;
+
+    width: 100%;
+
+    max-width: 380px;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    margin:
+        0 auto 25px;
+
+    border-radius: 20px;
+
+    border:
+        4px solid
+        rgba(
+            255,
+            255,
+            255,
+            0.8
+        );
+
+    box-shadow:
+        0 10px 30px
+        rgba(
+            100,
+            40,
+            90,
+            0.25
+        );
+
+    transition:
+        0.4s;
+}
+
+.imagem-carta:hover {
+
+    transform:
+        scale(1.03);
+}
+
+
+/* =========================
+   CARTA
+========================= */
+
+.letter-icon {
+
+    font-size: 3rem;
+
+    margin-bottom: 15px;
+}
+
+.letter h2 {
+
+    margin-bottom: 20px;
+
+    color: #8d326a;
+}
+
+.letter p {
+
+    font-size: 1.1rem;
+
+    line-height: 1.8;
+}
+
+.letter-heart {
+
+    font-size: 2rem;
+
+    margin-top: 25px;
+}
+
+
+/* =========================
+   CORAÇÕES
+========================= */
+
+.heart {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 200;
+
+    font-size: 20px;
+
+    animation:
+        heartFly
+        2s
+        ease-out
+        forwards;
+}
+
+@keyframes heartFly {
+
+    0% {
+
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(0.5)
+            rotate(0deg);
+    }
+
+    100% {
+
+        opacity: 0;
+
+        transform:
+            translateY(-100vh)
+            translateX(var(--moveX))
+            scale(1.4)
+            rotate(360deg);
+    }
+
+}
+
+
+/* =========================
+   ANIMAÇÃO INICIAL
+========================= */
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 600px) {
+
+    .moon {
+
+        width: 60px;
+        height: 60px;
+
+        top: 30px;
+        right: 7%;
+    }
+
+    .moon::after {
+
+        width: 60px;
+        height: 60px;
+
+        left: 15px;
+        top: -8px;
+    }
+
+    .hero {
+
+        padding-top: 100px;
+    }
+
+    .hero h1 {
+
+        font-size: 3rem;
+    }
+
+    .jardim h2,
+    .love-generator h2,
+    .final h2 {
+
+        font-size: 2rem;
+    }
+
+    .letter {
+
+        padding:
+            40px 20px;
+    }
+
+    .imagem-carta {
+
+        height: 210px;
+    }
+
+}

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Uma pequena declaração de amor para Daiane."
+    >
+
+    <title>Para Daiane ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         FUNDO
+    ========================== -->
+
+    <div class="stars"></div>
+    <div class="stars stars-2"></div>
+    <div class="stars stars-3"></div>
+
+    <div class="moon"></div>
+
+    <!-- Container dos corações -->
+    <div id="hearts-container"></div>
+
+
+    <!-- =========================
+         CONTEÚDO
+    ========================== -->
+
+    <main>
+
+        <!-- =========================
+             INTRODUÇÃO
+        ========================== -->
+
+        <section class="hero">
+
+            <p class="small-title">
+                ✨ Uma pequena surpresa ✨
+            </p>
+
+            <h1>
+                Para você, Daiane ❤️
+            </h1>
+
+            <p class="intro">
+                Entre tantas estrelas no céu,
+                existe uma que sempre consegue
+                chamar minha atenção...
+            </p>
+
+            <p class="intro">
+                E essa estrela é você. 🌙
+                a mais brilhante e incrivel de todas.
+            </p>
+
+            <button
+                class="start-button"
+                onclick="mostrarFlores()"
+            >
+                🌷 Entre no meu jardim
+            </button>
+
+        </section>
+
+           
+        <!-- =========================
+             JARDIM
+        ========================== -->
+
+        <section
+            id="jardim"
+            class="jardim"
+        >
+
+            <h2>
+                🌸 Um jardim para você
+            </h2>
+
+            <p class="subtitle">
+                Cada flor guarda uma pequena cartinha sobre você.
+                Clique nelas para descobrir. 💌
+            </p>
+
+
+            <div class="flowers">
+
+                <!-- CARTA 1 -->
+
+                <div
+                    class="flower-card"
+                    onclick="abrirCarta(0)"
+                >
+
+                    <div class="flower">
+                        🌹
+                    </div>
+
+                    <h3>
+                        Seu sorriso
+                    </h3>
+
+                    <span>
+                        Toque para abrir 💌
+                    </span>
+
+                </div>
+
+
+                <!-- CARTA 2 -->
+
+                <div
+                    class="flower-card"
+                    onclick="abrirCarta(1)"
+                >
+
+                    <div class="flower">
+                        🌷
+                    </div>
+
+                    <h3>
+                        Seu jeito
+                    </h3>
+
+                    <span>
+                        Toque para abrir 💌
+                    </span>
+
+                </div>
+
+
+                <!-- CARTA 3 -->
+
+                <div
+                    class="flower-card"
+                    onclick="abrirCarta(2)"
+                >
+
+                    <div class="flower">
+                        🌻
+                    </div>
+
+                    <h3>
+                        Seus olhos
+                    </h3>
+
+                    <span>
+                        Toque para abrir 💌
+                    </span>
+
+                </div>
+
+
+                <!-- CARTA 4 -->
+
+                <div
+                    class="flower-card"
+                    onclick="abrirCarta(3)"
+                >
+
+                    <div class="flower">
+                        🌺
+                    </div>
+
+                    <h3>
+                        Sua alegria
+                    </h3>
+
+                    <span>
+                        Toque para abrir 💌
+                    </span>
+
+                </div>
+
+
+                <!-- CARTA 5 -->
+
+                <div
+                    class="flower-card"
+                    onclick="abrirCarta(4)"
+                >
+
+                    <div class="flower">
+                        🌸
+                    </div>
+
+                    <h3>
+                        Sua personalidade
+                    </h3>
+
+                    <span>
+                        Toque para abrir 💌
+                    </span>
+
+                </div>
+
+
+                <!-- CARTA 6 -->
+
+                <div
+                    class="flower-card"
+                    onclick="abrirCarta(5)"
+                >
+
+                    <div class="flower">
+                        💐
+                    </div>
+
+                    <h3>
+                        O que você significa
+                    </h3>
+
+                    <span>
+                        Toque para abrir 💌
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             GERADOR DE FRASES
+        ========================== -->
+
+        <section class="love-generator">
+
+            <h2>
+                💖 Uma frase para você
+            </h2>
+
+            <p>
+                Às vezes faltam palavras...
+                então deixei algumas aqui.
+            </p>
+
+
+            <div
+                id="frase"
+                class="frase"
+            >
+                Clique no botão para descobrir uma. ✨
+            </div>
+
+
+            <button
+                class="love-button"
+                onclick="gerarFrase()"
+            >
+                💕 Me diga algo bonito
+            </button>
+
+        </section>
+
+
+        <!-- =========================
+             FINAL
+        ========================== -->
+
+        <section class="final">
+
+            <div class="final-heart">
+                ❤️
+            </div>
+
+            <h2>
+                Daiane
+            </h2>
+
+            <p>
+                Se eu pudesse transformar tudo
+                que sinto em estrelas,
+                provavelmente o céu nunca mais
+                ficaria escuro, pois você é a luz que ilumina a minha vida e dá sentido a tudo o que eu faço.
+                você é como uma noite estrelada em um céu escuro, trazendo beleza e esplendor pelo simples fato de existir. Eu te amo muito, e quero passar o resto da minha vida ao seu lado, cuidando de você, te fazendo feliz e te amando cada vez mais.
+            </p>
+
+            <p class="signature">
+                Feito especialmente para você. 🌙✨
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         MODAL DA CARTA
+    ========================== -->
+
+    <div
+        id="modal"
+        class="modal"
+    >
+
+        <div class="letter">
+
+            <!-- Fechar -->
+
+            <button
+                class="close"
+                onclick="fecharCarta()"
+                aria-label="Fechar carta"
+            >
+                ×
+            </button>
+
+
+            <!-- Ícone -->
+
+            <div class="letter-icon">
+                💌
+            </div>
+
+
+            <!-- IMAGEM -->
+
+            <img
+                id="imagemCarta"
+                class="imagem-carta"
+                src=""
+                alt=""
+            >
+
+
+            <!-- TÍTULO -->
+
+            <h2 id="tituloCarta">
+            </h2>
+
+
+            <!-- TEXTO -->
+
+            <p id="textoCarta">
+            </p>
+
+
+            <!-- CORAÇÃO -->
+
+            <div class="letter-heart">
+                ❤️
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
