@@ -7,91 +7,103 @@ const cartas = [
     {
         titulo: "Seu sorriso 🌹",
 
-        imagem: "img/seu sorriso.jpeg",
+        imagem: "img/seu-sorriso.jpeg",
 
         texto:
             "Uma das coisas mais bonitas em você é o seu sorriso. " +
-            "Ele é algo único e muito especial capaz de transformar um momento simples " +
+            "Ele é algo único e muito especial, capaz de transformar um momento simples " +
             "em algo que fica guardado para sempre na minha memória. " +
-            "É impossível não perceber quando você sorri." +
-            "O seu sorriso me fazem de uma pessoa melhor, eu amo ver o seu sorriso e saber que eu sou a razão dele."
+            "É impossível não perceber quando você sorri. " +
+            "O seu sorriso me faz querer ser uma pessoa melhor. " +
+            "Eu amo ver o seu sorriso e saber que eu sou a razão dele."
     },
 
 
     {
         titulo: "Seu jeito 🌷",
 
-        imagem: "img/seu jeito.jpeg",
+        imagem: "img/seu-jeito.jpeg",
 
         texto:
             "Eu gosto muito do seu jeito de ser. " +
             "Da maneira como você fala, das pequenas coisas que você faz " +
             "e até daqueles detalhes que talvez você nem perceba. " +
-            "São justamente essas pequenas coisas que fazem você ser tão especial." +
-            "Eu gosto do seu jeito de ser, do seu jeito de falar, do seu jeito de sorrir, do seu jeito de me olhar, do seu jeito de me abraçar, do seu jeito de me amar. Eu gosto de você do jeitinho que você é." +
-            " Eu quero que você saiba que você é a pessoa mais importante da minha vida e que eu te amo muito, não importa como você seja e eu vou amar cada minimo detalhezinho seu garota mesmo os que você não goste." 
+            "São justamente essas pequenas coisas que fazem você ser tão especial. " +
+            "Eu gosto do seu jeito de ser, do seu jeito de falar, do seu jeito de sorrir, " +
+            "do seu jeito de me olhar, do seu jeito de me abraçar e do seu jeito de me amar. " +
+            "Eu gosto de você do jeitinho que você é. " +
+            "Eu quero que você saiba que você é uma pessoa muito importante para mim " +
+            "e que eu amo cada mínimo detalhezinho seu, até aqueles que você não gosta."
     },
 
 
     {
         titulo: "Seus olhos 🌻",
 
-        imagem: "img/olhos.jpg",
+        imagem: "img/olhos.jpeg",
 
         texto:
-            "Amor os seus olhos são as joias mais brilhantes que eu ja pude ver em toda a minha vida" +
-            "Eu amo a forma como eles brilham enquanto você sorri, a forma como eles se iluminam quando você está feliz e a forma como eles me fazem sentir quando você olha para mim. " +
-            "Os seus olhos são a porta para a visão da sua alma e eu me sinto sortudo por poder olhar para você ate mesmo o mais profundo da sua alma, me demonstrando uma garota incrivel e extremamente delicada" +
-            "Eu me sinto perdido no brilho do seu olhar e na pureza da sua alma, e sinceramente eu prefiro continuar perdido nessa beleza que é você pra toda a minha vida"
+            "Amor, os seus olhos são as joias mais brilhantes que eu já pude ver em toda a minha vida. " +
+            "Eu amo a forma como eles brilham enquanto você sorri, " +
+            "a forma como eles se iluminam quando você está feliz " +
+            "e a forma como eles me fazem sentir quando você olha para mim. " +
+            "Os seus olhos parecem ser uma janela para a sua alma " +
+            "e eu me sinto sortudo por poder olhar para você e conhecer cada vez mais " +
+            "essa garota incrível e extremamente delicada. " +
+            "Eu me sinto perdido no brilho do seu olhar e na pureza da sua alma, " +
+            "e sinceramente prefiro continuar perdido nessa beleza que é você."
     },
 
 
     {
         titulo: "Sua alegria 🌺",
 
-        imagem: "img/alegria.jpg",
+        imagem: "img/alegria.jpeg",
 
         texto:
-            "Sua alegria é muito contagiante." +
-            "Eu me sinto regarregado de energia perto de você, eu tenho vontade de fazer tudo ao seu lado" +
-            "Eu amo a forma como você se diverte com as pequenas coisas da vida, e como você consegue encontrar alegria mesmo nos momentos mais simples. " +
-            "Sua alegria é a minha, e eu quero que você saiba que eu vou fazer de tudo para te ver feliz, porque a sua felicidade é a minha felicidade."
+            "Sua alegria é muito contagiante. " +
+            "Eu me sinto recarregado de energia perto de você " +
+            "e tenho vontade de fazer tudo ao seu lado. " +
+            "Eu amo a forma como você se diverte com as pequenas coisas da vida " +
+            "e como você consegue encontrar alegria mesmo nos momentos mais simples. " +
+            "Sua alegria também se torna a minha, " +
+            "e eu quero que você saiba que vou sempre querer ver você feliz."
     },
 
 
     {
         titulo: "Sua personalidade 🌸",
 
-        imagem: "img/personalidade.jpg",
+        imagem: "img/personalidade.jpeg",
 
         texto:
             "Você é uma pessoa que não precisa tentar ser outra pessoa para ser incrível. " +
             "Seu jeito, suas manias, suas brincadeiras e até suas pequenas peculiaridades " +
-            "fazem parte da pessoa maravilhosa que você é." +
-            "Eu amo a forma como você é autêntica e verdadeira, e como você não tem medo de mostrar quem você realmente é. " +
-            "Sua personalidade é única e especial, e eu me sinto sortudo por poder conhecer cada pedacinho dela." +
-            "Eu amo a sua personalidade, e eu quero que você saiba que eu vou te amar do jeitinho que você é, com todas as suas qualidades e defeitos, porque é isso que faz de você a pessoa incrível que eu amo."
+            "fazem parte da pessoa maravilhosa que você é. " +
+            "Eu amo a forma como você é autêntica e verdadeira " +
+            "e como você não tem medo de mostrar quem realmente é. " +
+            "Sua personalidade é única e especial, " +
+            "e eu me sinto sortudo por poder conhecer cada pedacinho dela. " +
+            "Eu quero que você saiba que vou amar você do jeitinho que você é, " +
+            "com todas as suas qualidades e defeitos."
     },
 
 
     {
         titulo: "O que você significa 💐",
 
-        imagem: "img/especial.jpg",
+        imagem: "img/especial.jpeg",
 
         texto:
             "Talvez eu nunca consiga colocar exatamente em palavras tudo aquilo " +
             "que você significa para mim. Mas posso dizer uma coisa: " +
             "ter você na minha vida é algo que eu valorizo muito. " +
-            "E espero que você nunca esqueça o quanto é especial." +
-            "eu quero que você saiba que você é a unica mulher em que eu amei verdadeiramente e que continuarei amando para todo o sempre" +
-            "Eu aprendi muitas coisas com você, e quero continuar aprendendo e fazendo as coisas ao seu lado e crescendo juntos " +
-            "você sabe que eu to aqui pra tudo que você precisar e que eu vou te amar para todo o sempre, e que eu quero passar o resto da minha vida com você, e que eu quero te fazer feliz todos os dias da minha vida" +
-            "Uma coisa que eu aprendi com você é que o amor é algo que precisa ser cultivado e cuidado, e eu quero cuidar de você da mesma forma que você cuida de mim, com carinho, atenção e dedicação. Eu quero ser o seu porto seguro." +
-            "Eu amo MUITO você daiane, muito mesmo, eu te amo com todas as minhas forças e alma, eu te amo com tudo que eu tenho" +
-            " O meu coração bate por você, minha mente não pensa em mais nada além de você," +
-            "Você é o meu maior sonho, o meu tudo, você é a minha preocupação numero 1, minha prioridade, minha vida" +
-            "Eu amo você minha princesa, minha deusa, minha vida, minha garota, minha namorada, futura esposa e a mulher com quem passarei toda a minha vida ao lado"
+            "E espero que você nunca esqueça o quanto é especial. " +
+            "Eu aprendi muitas coisas com você e quero continuar aprendendo, " +
+            "fazendo coisas ao seu lado e crescendo juntos. " +
+            "Você sabe que eu estou aqui para tudo que precisar. " +
+            "Eu quero estar ao seu lado, cuidar de você e construir muitos momentos especiais juntos. " +
+            "Eu amo muito você, Daiane. ❤️"
     }
 
 ];
@@ -123,7 +135,9 @@ function abrirCarta(index) {
         document.getElementById("textoCarta");
 
 
-    /* Coloca as informações */
+    /* ======================================
+       COLOCA AS INFORMAÇÕES
+    ====================================== */
 
     titulo.textContent =
         carta.titulo;
@@ -131,24 +145,35 @@ function abrirCarta(index) {
     texto.textContent =
         carta.texto;
 
-    imagem.src =
-        carta.imagem;
 
-    imagem.alt =
-        carta.titulo;
+    /*
+     * Mostra novamente a imagem.
+     * Isso é importante caso a carta anterior
+     * tenha apresentado erro.
+     */
+
+    imagem.style.display = "block";
+
+    imagem.src = carta.imagem;
+
+    imagem.alt = carta.titulo;
 
 
-    /* Abre o modal */
+    /* ======================================
+       ABRE O MODAL
+    ====================================== */
 
     modal.classList.add("active");
 
-    document.body.style.overflow =
-        "hidden";
+    document.body.style.overflow = "hidden";
 
 
-    /* Corações */
+    /* ======================================
+       CORAÇÕES
+    ====================================== */
 
     criarCoracoes(15);
+
 }
 
 
@@ -185,6 +210,7 @@ function fecharCarta() {
 
     document.body.style.overflow =
         "";
+
 }
 
 
@@ -311,6 +337,7 @@ function gerarFrase() {
     /* Explosão de corações */
 
     criarCoracoes(35);
+
 }
 
 
@@ -454,6 +481,7 @@ function mostrarFlores() {
 
 
     criarCoracoes(15);
+
 }
 
 
@@ -469,6 +497,7 @@ document.addEventListener(
             event.target.closest(
                 "button"
             );
+
 
         const clicouEmFlor =
             event.target.closest(
